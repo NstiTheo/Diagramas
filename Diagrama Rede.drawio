@@ -1,0 +1,221 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Rede Empresa" id="9ZxTensPhG6CjyIhaqY_">
+    <mxGraphModel dx="323514" dy="266425" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="3HikiHYOdxSwgEvuGb1k-16" edge="1" parent="1" source="3HikiHYOdxSwgEvuGb1k-1" target="3HikiHYOdxSwgEvuGb1k-2" />
+        <mxCell id="3HikiHYOdxSwgEvuGb1k-17" edge="1" parent="1" source="3HikiHYOdxSwgEvuGb1k-2" target="3HikiHYOdxSwgEvuGb1k-3" />
+        <mxCell id="3HikiHYOdxSwgEvuGb1k-18" edge="1" parent="1" source="3HikiHYOdxSwgEvuGb1k-3" target="3HikiHYOdxSwgEvuGb1k-4" />
+        <mxCell id="3HikiHYOdxSwgEvuGb1k-19" edge="1" parent="1" source="3HikiHYOdxSwgEvuGb1k-3" target="3HikiHYOdxSwgEvuGb1k-5" />
+        <mxCell id="3HikiHYOdxSwgEvuGb1k-20" edge="1" parent="1" source="3HikiHYOdxSwgEvuGb1k-3" target="3HikiHYOdxSwgEvuGb1k-9" />
+        <mxCell id="3HikiHYOdxSwgEvuGb1k-21" edge="1" parent="1" source="3HikiHYOdxSwgEvuGb1k-3" target="3HikiHYOdxSwgEvuGb1k-11" />
+        <mxCell id="3HikiHYOdxSwgEvuGb1k-22" edge="1" parent="1" source="3HikiHYOdxSwgEvuGb1k-3" target="3HikiHYOdxSwgEvuGb1k-13" />
+        <mxCell id="3HikiHYOdxSwgEvuGb1k-23" edge="1" parent="1" source="3HikiHYOdxSwgEvuGb1k-3" target="3HikiHYOdxSwgEvuGb1k-14" />
+        <mxCell id="3HikiHYOdxSwgEvuGb1k-24" edge="1" parent="1" source="3HikiHYOdxSwgEvuGb1k-3" target="3HikiHYOdxSwgEvuGb1k-15" />
+        <mxCell id="A5y3_gJBakrAeAptDMGj-79" edge="1" parent="1" source="A5y3_gJBakrAeAptDMGj-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="A5y3_gJBakrAeAptDMGj-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="A5y3_gJBakrAeAptDMGj-1" parent="1" style="shape=cloud;fillColor=#dae8fc" value="Internet" vertex="1">
+          <mxGeometry height="60" width="140" x="530" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="A5y3_gJBakrAeAptDMGj-2" parent="1" style="swimlane;fillColor=#f5f5f5" value="RACK (Infraestrutura)" vertex="1">
+          <mxGeometry height="400" width="300" x="450" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="A5y3_gJBakrAeAptDMGj-3" parent="A5y3_gJBakrAeAptDMGj-2" style="shape=mxgraph.networks.firewall;fillColor=#ffe6cc;fontColor=light-dark(#000000, #ffffff);" value="Firewall / Roteador (VPN)" vertex="1">
+          <mxGeometry height="60" width="220" x="40" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="A5y3_gJBakrAeAptDMGj-4" parent="A5y3_gJBakrAeAptDMGj-2" style="shape=mxgraph.networks.switch;fillColor=#d5e8d4" value="Switch 48 portas (VLANs)" vertex="1">
+          <mxGeometry height="60" width="220" x="40" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="A5y3_gJBakrAeAptDMGj-7" edge="1" parent="A5y3_gJBakrAeAptDMGj-2" source="A5y3_gJBakrAeAptDMGj-3" target="A5y3_gJBakrAeAptDMGj-4" />
+        <mxCell id="A5y3_gJBakrAeAptDMGj-8" edge="1" parent="A5y3_gJBakrAeAptDMGj-2" source="A5y3_gJBakrAeAptDMGj-4" target="A5y3_gJBakrAeAptDMGj-5" />
+        <mxCell id="A5y3_gJBakrAeAptDMGj-9" edge="1" parent="A5y3_gJBakrAeAptDMGj-2" source="A5y3_gJBakrAeAptDMGj-4" target="A5y3_gJBakrAeAptDMGj-6" />
+        <mxCell id="A5y3_gJBakrAeAptDMGj-55" parent="A5y3_gJBakrAeAptDMGj-2" style="image;html=1;image=img/lib/clip_art/computers/Server_128x128.png" value="" vertex="1">
+          <mxGeometry height="120" width="150" x="75" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="A5y3_gJBakrAeAptDMGj-56" parent="A5y3_gJBakrAeAptDMGj-2" style="shape=mxgraph.networks2.icon;aspect=fixed;fillColor=#EDEDED;strokeColor=#000000;gradientColor=#5B6163;network2IconShadow=1;network2bgFillColor=none;labelPosition=center;verticalLabelPosition=bottom;align=center;verticalAlign=top;network2Icon=mxgraph.networks2.patch_panel;network2IconXOffset=0.0001;network2IconYOffset=-0.0211;network2IconW=1;network2IconH=0.3359;" value="" vertex="1">
+          <mxGeometry height="46.8" width="139.31" x="80.35" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="A5y3_gJBakrAeAptDMGj-76" parent="A5y3_gJBakrAeAptDMGj-2" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Acesso Permitdo&lt;br&gt;(VLAN 10 e 20)" vertex="1">
+          <mxGeometry height="30" width="130" x="85" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="A5y3_gJBakrAeAptDMGj-80" edge="1" parent="A5y3_gJBakrAeAptDMGj-2" source="A5y3_gJBakrAeAptDMGj-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="A5y3_gJBakrAeAptDMGj-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="A5y3_gJBakrAeAptDMGj-81" edge="1" parent="A5y3_gJBakrAeAptDMGj-2" source="A5y3_gJBakrAeAptDMGj-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.49;entryY=0.388;entryDx=0;entryDy=0;entryPerimeter=0;" target="A5y3_gJBakrAeAptDMGj-56">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="A5y3_gJBakrAeAptDMGj-59" edge="1" parent="1" source="A5y3_gJBakrAeAptDMGj-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="220" y="480" />
+            </Array>
+            <mxPoint x="450" y="480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="A5y3_gJBakrAeAptDMGj-10" parent="1" style="swimlane;fillColor=#dae8fc" value="Administrativo (VLAN 10 + VPN)" vertex="1">
+          <mxGeometry height="270" width="300" x="100" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="A5y3_gJBakrAeAptDMGj-27" parent="A5y3_gJBakrAeAptDMGj-10" style="image;points=[];aspect=fixed;html=1;align=center;shadow=0;dashed=0;image=img/lib/allied_telesis/computer_and_terminals/Personal_Computer_with_Server.svg;" value="" vertex="1">
+          <mxGeometry height="62.400000000000006" width="62.400000000000006" x="10" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="A5y3_gJBakrAeAptDMGj-30" parent="A5y3_gJBakrAeAptDMGj-10" style="image;points=[];aspect=fixed;html=1;align=center;shadow=0;dashed=0;image=img/lib/allied_telesis/computer_and_terminals/Personal_Computer_with_Server.svg;" value="" vertex="1">
+          <mxGeometry height="62.400000000000006" width="62.400000000000006" x="118.80000000000001" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="A5y3_gJBakrAeAptDMGj-31" parent="A5y3_gJBakrAeAptDMGj-10" style="image;points=[];aspect=fixed;html=1;align=center;shadow=0;dashed=0;image=img/lib/allied_telesis/computer_and_terminals/Personal_Computer_with_Server.svg;" value="" vertex="1">
+          <mxGeometry height="62.400000000000006" width="62.400000000000006" x="230" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="A5y3_gJBakrAeAptDMGj-32" parent="A5y3_gJBakrAeAptDMGj-10" style="image;points=[];aspect=fixed;html=1;align=center;shadow=0;dashed=0;image=img/lib/allied_telesis/computer_and_terminals/Personal_Computer_with_Server.svg;" value="" vertex="1">
+          <mxGeometry height="62.400000000000006" width="62.400000000000006" x="60" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="A5y3_gJBakrAeAptDMGj-33" parent="A5y3_gJBakrAeAptDMGj-10" style="image;points=[];aspect=fixed;html=1;align=center;shadow=0;dashed=0;image=img/lib/allied_telesis/computer_and_terminals/Personal_Computer_with_Server.svg;" value="" vertex="1">
+          <mxGeometry height="62.400000000000006" width="62.400000000000006" x="181.2" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="A5y3_gJBakrAeAptDMGj-16" parent="A5y3_gJBakrAeAptDMGj-10" value="Impressora 1" vertex="1">
+          <mxGeometry height="40" width="120" x="100" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="A5y3_gJBakrAeAptDMGj-62" edge="1" parent="1" source="A5y3_gJBakrAeAptDMGj-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="A5y3_gJBakrAeAptDMGj-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="A5y3_gJBakrAeAptDMGj-12" parent="1" style="swimlane;fillColor=#d5e8d4" value="Operacional (VLAN 20)" vertex="1">
+          <mxGeometry height="270" width="300" x="450" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="A5y3_gJBakrAeAptDMGj-34" parent="A5y3_gJBakrAeAptDMGj-12" style="image;points=[];aspect=fixed;html=1;align=center;shadow=0;dashed=0;image=img/lib/allied_telesis/computer_and_terminals/Personal_Computer_with_Server.svg;" value="" vertex="1">
+          <mxGeometry height="40" width="40" x="10" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="A5y3_gJBakrAeAptDMGj-35" parent="A5y3_gJBakrAeAptDMGj-12" style="image;points=[];aspect=fixed;html=1;align=center;shadow=0;dashed=0;image=img/lib/allied_telesis/computer_and_terminals/Personal_Computer_with_Server.svg;" value="" vertex="1">
+          <mxGeometry height="40" width="40" x="70" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="A5y3_gJBakrAeAptDMGj-36" parent="A5y3_gJBakrAeAptDMGj-12" style="image;points=[];aspect=fixed;html=1;align=center;shadow=0;dashed=0;image=img/lib/allied_telesis/computer_and_terminals/Personal_Computer_with_Server.svg;" value="" vertex="1">
+          <mxGeometry height="40" width="40" x="130" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="A5y3_gJBakrAeAptDMGj-37" parent="A5y3_gJBakrAeAptDMGj-12" style="image;points=[];aspect=fixed;html=1;align=center;shadow=0;dashed=0;image=img/lib/allied_telesis/computer_and_terminals/Personal_Computer_with_Server.svg;" value="" vertex="1">
+          <mxGeometry height="40" width="40" x="190" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="A5y3_gJBakrAeAptDMGj-38" parent="A5y3_gJBakrAeAptDMGj-12" style="image;points=[];aspect=fixed;html=1;align=center;shadow=0;dashed=0;image=img/lib/allied_telesis/computer_and_terminals/Personal_Computer_with_Server.svg;" value="" vertex="1">
+          <mxGeometry height="40" width="40" x="250" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="A5y3_gJBakrAeAptDMGj-39" parent="A5y3_gJBakrAeAptDMGj-12" style="image;points=[];aspect=fixed;html=1;align=center;shadow=0;dashed=0;image=img/lib/allied_telesis/computer_and_terminals/Personal_Computer_with_Server.svg;" value="" vertex="1">
+          <mxGeometry height="40" width="40" x="10" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="A5y3_gJBakrAeAptDMGj-40" parent="A5y3_gJBakrAeAptDMGj-12" style="image;points=[];aspect=fixed;html=1;align=center;shadow=0;dashed=0;image=img/lib/allied_telesis/computer_and_terminals/Personal_Computer_with_Server.svg;" value="" vertex="1">
+          <mxGeometry height="40" width="40" x="70" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="A5y3_gJBakrAeAptDMGj-41" parent="A5y3_gJBakrAeAptDMGj-12" style="image;points=[];aspect=fixed;html=1;align=center;shadow=0;dashed=0;image=img/lib/allied_telesis/computer_and_terminals/Personal_Computer_with_Server.svg;" value="" vertex="1">
+          <mxGeometry height="40" width="40" x="130" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="A5y3_gJBakrAeAptDMGj-42" parent="A5y3_gJBakrAeAptDMGj-12" style="image;points=[];aspect=fixed;html=1;align=center;shadow=0;dashed=0;image=img/lib/allied_telesis/computer_and_terminals/Personal_Computer_with_Server.svg;" value="" vertex="1">
+          <mxGeometry height="40" width="40" x="190" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="A5y3_gJBakrAeAptDMGj-43" parent="A5y3_gJBakrAeAptDMGj-12" style="image;points=[];aspect=fixed;html=1;align=center;shadow=0;dashed=0;image=img/lib/allied_telesis/computer_and_terminals/Personal_Computer_with_Server.svg;" value="" vertex="1">
+          <mxGeometry height="40" width="40" x="250" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="A5y3_gJBakrAeAptDMGj-44" parent="A5y3_gJBakrAeAptDMGj-12" style="image;points=[];aspect=fixed;html=1;align=center;shadow=0;dashed=0;image=img/lib/allied_telesis/computer_and_terminals/Personal_Computer_with_Server.svg;" value="" vertex="1">
+          <mxGeometry height="40" width="40" x="10" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="A5y3_gJBakrAeAptDMGj-45" parent="A5y3_gJBakrAeAptDMGj-12" style="image;points=[];aspect=fixed;html=1;align=center;shadow=0;dashed=0;image=img/lib/allied_telesis/computer_and_terminals/Personal_Computer_with_Server.svg;" value="" vertex="1">
+          <mxGeometry height="40" width="40" x="70" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="A5y3_gJBakrAeAptDMGj-46" parent="A5y3_gJBakrAeAptDMGj-12" style="image;points=[];aspect=fixed;html=1;align=center;shadow=0;dashed=0;image=img/lib/allied_telesis/computer_and_terminals/Personal_Computer_with_Server.svg;" value="" vertex="1">
+          <mxGeometry height="40" width="40" x="130" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="A5y3_gJBakrAeAptDMGj-47" parent="A5y3_gJBakrAeAptDMGj-12" style="image;points=[];aspect=fixed;html=1;align=center;shadow=0;dashed=0;image=img/lib/allied_telesis/computer_and_terminals/Personal_Computer_with_Server.svg;" value="" vertex="1">
+          <mxGeometry height="40" width="40" x="190" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="A5y3_gJBakrAeAptDMGj-48" parent="A5y3_gJBakrAeAptDMGj-12" style="image;points=[];aspect=fixed;html=1;align=center;shadow=0;dashed=0;image=img/lib/allied_telesis/computer_and_terminals/Personal_Computer_with_Server.svg;" value="" vertex="1">
+          <mxGeometry height="40" width="40" x="250" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="A5y3_gJBakrAeAptDMGj-49" parent="A5y3_gJBakrAeAptDMGj-12" style="image;points=[];aspect=fixed;html=1;align=center;shadow=0;dashed=0;image=img/lib/allied_telesis/computer_and_terminals/Personal_Computer_with_Server.svg;" value="" vertex="1">
+          <mxGeometry height="40" width="40" x="10" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="A5y3_gJBakrAeAptDMGj-50" parent="A5y3_gJBakrAeAptDMGj-12" style="image;points=[];aspect=fixed;html=1;align=center;shadow=0;dashed=0;image=img/lib/allied_telesis/computer_and_terminals/Personal_Computer_with_Server.svg;" value="" vertex="1">
+          <mxGeometry height="40" width="40" x="70" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="A5y3_gJBakrAeAptDMGj-52" parent="A5y3_gJBakrAeAptDMGj-12" style="image;points=[];aspect=fixed;html=1;align=center;shadow=0;dashed=0;image=img/lib/allied_telesis/computer_and_terminals/Personal_Computer_with_Server.svg;" value="" vertex="1">
+          <mxGeometry height="40" width="40" x="190" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="A5y3_gJBakrAeAptDMGj-53" parent="A5y3_gJBakrAeAptDMGj-12" style="image;points=[];aspect=fixed;html=1;align=center;shadow=0;dashed=0;image=img/lib/allied_telesis/computer_and_terminals/Personal_Computer_with_Server.svg;" value="" vertex="1">
+          <mxGeometry height="40" width="40" x="250" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="A5y3_gJBakrAeAptDMGj-17" parent="A5y3_gJBakrAeAptDMGj-12" value="Impressora 2" vertex="1">
+          <mxGeometry height="40" width="120" x="90" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="A5y3_gJBakrAeAptDMGj-60" edge="1" parent="1" source="A5y3_gJBakrAeAptDMGj-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="A5y3_gJBakrAeAptDMGj-1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="970" y="50" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="A5y3_gJBakrAeAptDMGj-14" parent="1" style="swimlane;fillColor=#f8cecc" value="Visitantes (VLAN 30 - Isolado)" vertex="1">
+          <mxGeometry height="200" width="300" x="800" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="A5y3_gJBakrAeAptDMGj-54" parent="A5y3_gJBakrAeAptDMGj-14" style="sketch=0;html=1;pointerEvents=1;dashed=0;fillColor=#036897;strokeColor=#ffffff;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.cisco.misc.access_point;" value="" vertex="1">
+          <mxGeometry height="34" width="75" x="112.5" y="92.4" as="geometry" />
+        </mxCell>
+        <mxCell id="A5y3_gJBakrAeAptDMGj-64" parent="A5y3_gJBakrAeAptDMGj-14" style="image;points=[];aspect=fixed;html=1;align=center;shadow=0;dashed=0;image=img/lib/allied_telesis/computer_and_terminals/Smartphone.svg;" value="" vertex="1">
+          <mxGeometry height="43.199999999999996" width="19.8" x="60" y="39.60000000000002" as="geometry" />
+        </mxCell>
+        <mxCell id="A5y3_gJBakrAeAptDMGj-65" parent="A5y3_gJBakrAeAptDMGj-14" style="image;points=[];aspect=fixed;html=1;align=center;shadow=0;dashed=0;image=img/lib/allied_telesis/computer_and_terminals/Laptop.svg;" value="" vertex="1">
+          <mxGeometry height="42.599999999999994" width="42" x="210" y="40.200000000000045" as="geometry" />
+        </mxCell>
+        <mxCell id="A5y3_gJBakrAeAptDMGj-66" parent="A5y3_gJBakrAeAptDMGj-14" style="image;points=[];aspect=fixed;html=1;align=center;shadow=0;dashed=0;image=img/lib/allied_telesis/computer_and_terminals/Smartphone.svg;" value="" vertex="1">
+          <mxGeometry height="43.199999999999996" width="19.8" x="221.10000000000002" y="126.39999999999998" as="geometry" />
+        </mxCell>
+        <mxCell id="A5y3_gJBakrAeAptDMGj-68" parent="A5y3_gJBakrAeAptDMGj-14" style="image;points=[];aspect=fixed;html=1;align=center;shadow=0;dashed=0;image=img/lib/allied_telesis/computer_and_terminals/Laptop.svg;" value="" vertex="1">
+          <mxGeometry height="42.599999999999994" width="42" x="48.89999999999998" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="A5y3_gJBakrAeAptDMGj-57" edge="1" parent="1" source="A5y3_gJBakrAeAptDMGj-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-50" y="810" />
+              <mxPoint x="-50" y="460" />
+            </Array>
+            <mxPoint x="450" y="460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="A5y3_gJBakrAeAptDMGj-63" edge="1" parent="1" source="A5y3_gJBakrAeAptDMGj-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="780" y="810" />
+              <mxPoint x="780" y="480" />
+            </Array>
+            <mxPoint x="750" y="480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="A5y3_gJBakrAeAptDMGj-58" edge="1" parent="1" source="A5y3_gJBakrAeAptDMGj-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1220" y="900" />
+              <mxPoint x="1220" y="460" />
+            </Array>
+            <mxPoint x="750" y="460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="A5y3_gJBakrAeAptDMGj-19" edge="1" parent="1" source="A5y3_gJBakrAeAptDMGj-1" target="A5y3_gJBakrAeAptDMGj-3" />
+        <mxCell id="A5y3_gJBakrAeAptDMGj-20" edge="1" parent="1" source="A5y3_gJBakrAeAptDMGj-5" target="A5y3_gJBakrAeAptDMGj-10" />
+        <mxCell id="A5y3_gJBakrAeAptDMGj-21" edge="1" parent="1" source="A5y3_gJBakrAeAptDMGj-5" target="A5y3_gJBakrAeAptDMGj-12" />
+        <mxCell id="A5y3_gJBakrAeAptDMGj-22" edge="1" parent="1" source="A5y3_gJBakrAeAptDMGj-5" target="A5y3_gJBakrAeAptDMGj-14" />
+        <mxCell id="A5y3_gJBakrAeAptDMGj-23" edge="1" parent="1" source="A5y3_gJBakrAeAptDMGj-5" target="A5y3_gJBakrAeAptDMGj-16" />
+        <mxCell id="A5y3_gJBakrAeAptDMGj-24" edge="1" parent="1" source="A5y3_gJBakrAeAptDMGj-5" target="A5y3_gJBakrAeAptDMGj-17" />
+        <mxCell id="A5y3_gJBakrAeAptDMGj-25" edge="1" parent="1" source="A5y3_gJBakrAeAptDMGj-5" target="A5y3_gJBakrAeAptDMGj-18" />
+        <mxCell id="A5y3_gJBakrAeAptDMGj-69" parent="1" style="swimlane;fillColor=#f8cecc" value="Operacional Visitantes" vertex="1">
+          <mxGeometry height="200" width="300" x="800" y="790" as="geometry" />
+        </mxCell>
+        <mxCell id="A5y3_gJBakrAeAptDMGj-18" parent="A5y3_gJBakrAeAptDMGj-69" value="Impressora 3" vertex="1">
+          <mxGeometry height="40" width="120" x="90" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="A5y3_gJBakrAeAptDMGj-75" parent="A5y3_gJBakrAeAptDMGj-69" style="image;points=[];aspect=fixed;html=1;align=center;shadow=0;dashed=0;image=img/lib/allied_telesis/computer_and_terminals/Personal_Computer_with_Server.svg;" value="" vertex="1">
+          <mxGeometry height="40" width="40" x="130" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="A5y3_gJBakrAeAptDMGj-77" parent="1" style="image;points=[];aspect=fixed;html=1;align=center;shadow=0;dashed=0;image=img/lib/allied_telesis/security/Router_VPN.svg;" value="" vertex="1">
+          <mxGeometry height="39.6" width="55.800000000000004" x="210" y="180.2" as="geometry" />
+        </mxCell>
+        <mxCell id="A5y3_gJBakrAeAptDMGj-78" edge="1" parent="1" source="A5y3_gJBakrAeAptDMGj-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="A5y3_gJBakrAeAptDMGj-77">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
